@@ -1,0 +1,6 @@
+{
+  "name": "Расписание Кабинетов",
+  "description": "Офлайн-приложение для просмотра расписания аудиторий БГУИР на базе bzrkr.github.io/raspisanieoffline без доступа к интернету.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
